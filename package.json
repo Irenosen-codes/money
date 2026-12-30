@@ -1,13 +1,12 @@
 {
   "name": "money",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "",
   "scripts": {
     "test": "vitest run",
     "build": "tsc -p tsconfig.build.json"
-    
   },
-   "exports": {
+  "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
